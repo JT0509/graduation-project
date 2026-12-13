@@ -1,6 +1,6 @@
 % Encoding: UTF-8
-% 补充文献 BibTeX（共 9 篇，已全部通过 CrossRef API / arXiv API / 国内期刊官方及权威检索快照核验）
-% 适用于 Zotero 批量导入（文件 -> 导入 -> 选择本 .bib 文件）
+% 补充文献 BibTeX（一轮后补保留 6 篇；已移出淘汰的 Ye 2024 / Hu 2019 / Zhou 2019，全部经 CrossRef / arXiv / 国内期刊官网核验）
+% 与 导出的条目.bib (15篇) + 补充文献_机械构型与传感布置_16篇.bib (16篇) 共同组成 37 篇终版文献库
 
 @article{islam_person-following_2019,
 	title = {Person-following by autonomous robots: A categorical overview},
@@ -28,20 +28,6 @@
 	url = {https://doi.org/10.1117/12.2016013},
 	language = {en},
 	note = {类别A2: 面向美军步兵分队伴随“机器骡子”MULE-F的无信标抗遮挡领航跟踪系统},
-}
-
-@article{ye_person_2024,
-	title = {Person Re-Identification for Robot Person Following With Online Continual Learning},
-	volume = {9},
-	number = {11},
-	pages = {9151--9158},
-	journal = {IEEE Robotics and Automation Letters},
-	author = {Ye, Hanjing and Zhao, Jieting and Zhan, Yu and Chen, Weinan and He, Li and Zhang, Hong},
-	year = {2024},
-	doi = {10.1109/LRA.2024.3438042},
-	url = {https://doi.org/10.1109/LRA.2024.3438042},
-	language = {en},
-	note = {类别A3: 移动机器人行人跟随抗遮挡与视角/光照域偏移在线持续学习Re-ID; 预印本 arXiv:2309.11727},
 }
 
 @article{han_leader-follower_2024,
@@ -85,20 +71,6 @@
 	note = {类别B2: 北京理工大学战场烟雾遮挡环境下轻量YOLO+改进DBSCAN多源融合目标检测与跟踪},
 }
 
-@article{hu_mpc_2019,
-	title = {基于模型预测控制的无人驾驶履带车辆轨迹跟踪方法研究},
-	volume = {40},
-	number = {3},
-	pages = {456--463},
-	journal = {兵工学报},
-	author = {{胡佳鸣} and {胡宇辉} and {陈慧岩} and {刘凯}},
-	year = {2019},
-	doi = {10.3969/j.issn.1000-1093.2019.03.002},
-	url = {https://doi.org/10.3969/j.issn.1000-1093.2019.03.002},
-	language = {zh},
-	note = {类别B3: 北京理工大学无人驾驶履带车辆滑移转向运动学建模、Bezier路径拟合与MPC轨迹跟踪},
-}
-
 @misc{aharon_bot-sort_2022,
 	title = {BoT-SORT: Robust Associations Multi-Pedestrian Tracking},
 	author = {Aharon, Nir and Orfaig, Roy and Bobrovsky, Ben-Zion},
@@ -109,18 +81,5 @@
 	doi = {10.48550/arXiv.2206.14651},
 	url = {https://arxiv.org/abs/2206.14651},
 	language = {en},
-	note = {类别C1: 本课题直接采用的BoT-SORT多目标关联跟踪原典（含相机运动补偿CMC与Re-ID关联）},
-}
-
-@inproceedings{zhou_omni-scale_2019,
-	title = {Omni-Scale Feature Learning for Person Re-Identification},
-	pages = {3701--3711},
-	booktitle = {2019 IEEE/CVF International Conference on Computer Vision (ICCV)},
-	publisher = {IEEE},
-	author = {Zhou, Kaiyang and Yang, Yongxin and Cavallaro, Andrea and Xiang, Tao},
-	year = {2019},
-	doi = {10.1109/ICCV.2019.00380},
-	url = {https://doi.org/10.1109/ICCV.2019.00380},
-	language = {en},
-	note = {类别C2: 本课题直接采用的OSNet轻量级全尺度行人重识别网络原典},
+	note = {类别C1: BoT-SORT多目标关联跟踪原典（含相机运动补偿CMC与IoU-ReID融合），支撑动态目标基础跟踪基线选型},
 }
